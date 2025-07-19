@@ -11,9 +11,11 @@
 - [ ] :lipstick: Fix hardcoded default Trip image
 
 ### Misc
-- [ ] :sparkles: Guided-tour
+- [ ] :memo: Documentation
+- [ ] :sparkles: Show help on inputs to indicate the hidden features
 - [ ] :bug: Update Marker image default on Category update
-- [ ] :zap: : Make Category.image optional
+- [ ] :zap: Make Category.image optional
 
 ### Framework
+- [ ] :lipstick: Option to set map tiles in chosen language (currently displays language and alphabet of the viewed country)
 - [ ] maplibre-gl migration
