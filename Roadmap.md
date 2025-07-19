@@ -6,7 +6,7 @@
   - [ ] Trip: display trace
 
 ### Trip
-- [ ] :sparkles: Trip routing on hover (Leaflet.ant-path, Leaflet.Arc)
+- [x] :sparkles: Trip routing on ~hover~ day click
 - [ ] :sparkles: Trip Constraints status panel (TODO Panel-style)
 - [x] :sparkles: Trip.archived feature
 - [ ] :lipstick: Fix hardcoded default Trip image
