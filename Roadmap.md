@@ -11,9 +11,9 @@
 - [ ] :lipstick: Fix hardcoded default Trip image
 
 ### Misc
+- [ ] :sparkles: Guided-tour
 - [ ] :bug: Update Marker image default on Category update
 - [ ] :zap: : Make Category.image optional
-
 
 ### Framework
 - [ ] maplibre-gl migration
