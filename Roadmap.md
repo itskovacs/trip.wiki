@@ -1,5 +1,6 @@
 ### GPX
 - [ ] :sparkles: Handle GPX Data
+  - [ ] Clean-up GPX file (Keep only *segments*/*trkpt* `lat`/`lng`)
   - [ ] Map: display trace
   - [ ] Handle on Place Create/Update
   - [ ] Trip: display trace
