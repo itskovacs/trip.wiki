@@ -10,12 +10,16 @@
 - [ ] :sparkles: Trip Constraints status panel (TODO Panel-style)
 - [x] :sparkles: Trip.archived feature
 - [ ] :lipstick: Fix hardcoded default Trip image
+- [ ] :lipstick: Hover buttons on trip's days not showing in mobile
+- [ ] :lipstick: Trip manage places: sort by names
+- [ ] :bug: Update Trip price on day item creation
 
 ### Misc
 - [ ] :memo: Documentation
 - [x] :sparkles: Show help on inputs to indicate the hidden features
 - [ ] :bug: Update Marker image default on Category update
 - [ ] :zap: Make Category.image optional
+- [ ] :zap: Handle 'xx,xxxx° ?, yy,yyyy° ?' format for LatLNg parser
 
 ### Framework
 - [x] :lipstick: Option to set map tiles in chosen language (currently displays language and alphabet of the viewed country)
