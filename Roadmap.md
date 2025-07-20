@@ -13,6 +13,7 @@
 - [ ] :lipstick: Hover buttons on trip's days not showing in mobile
 - [ ] :lipstick: Trip manage places: sort by names
 - [ ] :bug: Update Trip price on day item creation
+- [ ] :lipstick: Collapsible panels
 
 ### Misc
 - [ ] :memo: Documentation
