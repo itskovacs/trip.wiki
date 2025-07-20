@@ -20,6 +20,7 @@
 - [ ] :bug: Update Marker image default on Category update
 - [ ] :zap: Make Category.image optional
 - [ ] :zap: Handle 'xx,xxxx° ?, yy,yyyy° ?' format for LatLNg parser
+- [ ] :lipstick: price: restrict to positive number
 
 ### Framework
 - [x] :lipstick: Option to set map tiles in chosen language (currently displays language and alphabet of the viewed country)
