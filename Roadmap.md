@@ -14,6 +14,7 @@
 - [ ] :lipstick: Trip manage places: sort by names
 - [ ] :bug: Update Trip price on day item creation
 - [ ] :lipstick: Collapsible panels
+- [ ] :lipstick: Make table columns resizable
 
 ### Misc
 - [ ] :memo: Documentation
