@@ -6,19 +6,18 @@
   - [ ] Trip: display trace
 
 ### Trip
-- [ ] :lipstick: Fix hardcoded default Trip image
+- [x] :lipstick: Fix hardcoded default Trip image
 - [ ] :lipstick: Make table columns resizable
 
 ### Misc
 - [ ] :memo: Documentation
-- [ ] :bug: Update Marker image default on Category update
-- [ ] :zap: Make Category.image optional
+- [x] :bug: Update Marker image default on Category update
+- [x] :zap: Make Category.image optional
 - [ ] :zap: Handle Apple Plan LatLng format: `xx,xxxx° ?, yy,yyyy° ?`
-- [ ] :lipstick: price: restrict to positive number
-- [ ] :zap: Toggle Place.image. Show Category.image by default for performance/network
+- [x] :zap: Toggle Place.image. Show Category.image by default for performance/network
 
 ### Framework
 - [ ] :zap: Auth provider: `oidc`, `basic`
-- [ ] :zap: Docker `config.yml` entrypoint.sh
+- [x] :zap: Docker `config.yml` volume bind
 - [ ] :sparkles: Option to specify custom tiles in settings
 - [ ] maplibre-gl migration
