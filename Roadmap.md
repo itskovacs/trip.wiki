@@ -8,10 +8,10 @@
 - [ ] :lipstick: Make table columns resizable
 
 ### Misc
+- [ ] :lipstick: Dark theme
 - [ ] :memo: Documentation
 - [ ] :zap: Handle Apple Plan LatLng format: `xx,xxxx° ?, yy,yyyy° ?`
 
 ### Framework
-- [ ] :zap: Auth provider: `oidc`, `basic`
 - [ ] :sparkles: Option to specify custom tiles in settings
 - [ ] maplibre-gl migration
