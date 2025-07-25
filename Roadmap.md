@@ -8,9 +8,7 @@
 - [ ] :lipstick: Make table columns resizable
 
 ### Misc
-- [ ] :lipstick: Dark theme
-- [ ] :memo: Documentation
-- [ ] :zap: Handle Apple Plan LatLng format: `xx,xxxx° ?, yy,yyyy° ?`
+- [ ] :lipstick: Dark mode for map
 
 ### Framework
 - [ ] :sparkles: Option to specify custom tiles in settings
