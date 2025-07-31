@@ -11,5 +11,6 @@
 - [ ] :lipstick: Dark mode for map
 
 ### Framework
+- [ ] :sparkles: Support Docker env variable for configuration
 - [ ] :sparkles: Option to specify custom tiles in settings
 - [ ] maplibre-gl migration
