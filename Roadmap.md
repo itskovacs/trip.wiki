@@ -9,6 +9,5 @@
 - [ ] :sparkles: Trip sharing / collaboration
 
 ### Framework
-- [ ] :zap: Angular code optimizations
 - [ ] OIDC use `sub` instead of `preferred_username`
 - [ ] maplibre-gl migration
