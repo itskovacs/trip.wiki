@@ -12,5 +12,6 @@
 - [ ] :sparkles: Handle GPX on table items
 
 ### Framework
+- [ ] Bulk import, e.g. Google Maps
 - [ ] OIDC use `sub` instead of `preferred_username`
 - [ ] maplibre-gl migration
