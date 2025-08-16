@@ -5,12 +5,11 @@
   - [ ] Trip: display trace
 
 ### Trip
-- [ ] :lipstick: Table filtering and customization
 - [ ] :sparkles: Trip sharing / collaboration
     - [ ] Trip sharing: handle currency
-- [ ] :sparkles: Packing stuff list
-- [ ] Review list (todo list w/ watchlist)
-- [ ] GPX
+    - [ ] Trip collaboration: link expenses to users
+- [ ] :sparkles: Review list (todo list w/ watchlist)
+- [ ] :sparkles: Handle GPX on table items
 
 ### Framework
 - [ ] OIDC use `sub` instead of `preferred_username`
