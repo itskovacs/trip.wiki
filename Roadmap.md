@@ -5,10 +5,11 @@
   - [ ] Trip: display trace
 
 ### Trip
-- [ ] :sparkles: Trip sharing / collaboration
+- [x] :sparkles: Trip sharing
     - [ ] Trip sharing: handle currency
+- [x] :sparkles: Trip collaboration
     - [ ] Trip collaboration: link expenses to users
-- [ ] :sparkles: Review list (todo list w/ watchlist)
+    - [ ] Trip collaboration: real-time collaboration sockets
 - [ ] :sparkles: Handle GPX on table items
 
 ### Framework
