@@ -5,6 +5,7 @@
   - [ ] Trip: display trace
 
 ### Trip
+- [ ] Export/Import packing list and checklist
 - [x] :sparkles: Trip sharing
     - [ ] Trip sharing: handle currency
 - [x] :sparkles: Trip collaboration
