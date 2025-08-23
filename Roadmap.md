@@ -1,13 +1,13 @@
 ### GPX
 - [ ] :sparkles: Handle GPX Data
   - [ ] Clean-up GPX file (Keep only *segments*/*trkpt* `lat`/`lng`)
-  - [ ] Map: display trace
+  - [x] Map: display trace
   - [ ] Trip: display trace
 
 ### Trip
 - [ ] Export/Import packing list and checklist
 - [x] :sparkles: Trip sharing
-    - [ ] Trip sharing: handle currency
+    - [x] Trip sharing: handle currency
 - [x] :sparkles: Trip collaboration
     - [ ] Trip collaboration: link expenses to users
     - [ ] Trip collaboration: real-time collaboration sockets
