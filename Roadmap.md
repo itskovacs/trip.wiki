@@ -11,7 +11,7 @@
 - [x] :sparkles: Trip sharing
     - [x] Trip sharing: handle currency
 - [x] :sparkles: Trip collaboration
-    - [ ] Trip collaboration: link expenses to users
+    - [x] Trip collaboration: link expenses to users
     - [ ] Trip collaboration: real-time collaboration sockets
 - [ ] :sparkles: Handle GPX on table items
 
